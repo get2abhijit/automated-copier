@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+logs/
+.venv/
+venv/
+.env
+.vscode/
+git-commands.local.txt
+instructions.md
+config.json

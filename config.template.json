@@ -1,0 +1,8 @@
+{
+  "source_folder": "\\\\server\\share\\builds",
+  "destination_folder": "D:\\BuildDrops",
+  "target_file": null,
+  "target_file_template": "CadCam_{build_folder}_Setup.7z",
+  "build_folder_regex": "^\\d+\\.\\d+\\.\\d+\\.\\d+$",
+  "log_file": "logs/copy_build.log"
+}
